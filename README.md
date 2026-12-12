@@ -36,6 +36,12 @@ Personal configurations, customization projects, and utilities from my time expl
 | [Sober Roblox Fonts](https://github.com/oclunny/sober-roblox-fonts) | Lightweight font overlays for Roblox running through Sober. |
 | [Panorama Icons](https://github.com/oclunny/panorama-icons-byclunny) | A personal Linux icon customization project. |
 
+## Linux distros I’ve tried
+
+Arch Linux · NixOS · Artix Linux · CachyOS · Omarchy · Linux Mint · Fedora · Zorin OS · Void Linux · Garuda Linux · Kali Linux · Ubuntu · Debian · Pop!_OS · Manjaro
+
+**Honorable mention: Omarchy.** It’s my personal favorite.
+
 ## Technical stack
 
 | | |
